@@ -1,16 +1,33 @@
-<!-- index.html -->
 <!doctype html>
 <html lang="es-MX">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Boxfox1 Imprenta Industrial | Señalética, etiquetas, serigrafía y material operativo</title>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-2JMLSNTKL0"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-2JMLSNTKL0");
+    </script>
+
+    <title>
+      Boxfox1 Imprenta Industrial | Señalética, etiquetas, serigrafía y material
+      operativo
+    </title>
     <meta
       name="description"
       content="Imprenta industrial para operación, seguridad y cumplimiento: señalética, etiquetas, identificación visual y materiales internos. Cotiza rápido."
     />
     <meta name="robots" content="index,follow" />
+    <meta name="theme-color" content="#0b1220" />
     <link rel="canonical" href="https://imprenta.boxfox1.com/" />
 
     <!-- Open Graph -->
@@ -23,401 +40,644 @@
     <meta property="og:url" content="https://imprenta.boxfox1.com/" />
     <meta property="og:site_name" content="Boxfox1" />
 
-    <!-- Favicons -->
-    <link rel="icon" href="favicon.ico" />
-    <link rel="apple-touch-icon" href="favicon.ico" />
+    <link rel="icon" href="assets/img/favicon.ico" />
 
-    <!-- Font -->
+    <!-- Roboto -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap"
       rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap"
     />
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2JMLSNTKL0"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
-      gtag("config", "G-2JMLSNTKL0");
-    </script>
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="assets/css/main.css?v=1" />
+    <link rel="stylesheet" href="assets/css/main.css" />
   </head>
 
   <body>
-    <!-- NAV (sticky, sin botón flotante) -->
-    <header class="site-header">
-      <div class="container">
-        <nav class="nav">
-          <a class="brand" href="#inicio" aria-label="Boxfox1 Imprenta Industrial">
-            <img
-              src="assets/img/boxfox1.logo.white.webp"
-              alt="Boxfox1"
-              width="140"
-              height="28"
-              loading="eager"
-              decoding="async"
-            />
-            <span class="brand-sub">Imprenta</span>
-          </a>
+    <a class="skip" href="#principal">Saltar al contenido</a>
 
-          <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
-            <span></span><span></span><span></span>
-          </button>
+    <!-- Tira superior -->
+    <div class="tira" role="note" aria-label="Identidad y alcance">
+      <div class="wrap tira__inner">
+        <span class="chip">Industry Standard</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span class="muted">Imprenta Industrial</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span class="muted">Señalética · Etiquetas · Serigrafía</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span class="muted">Operación + Seguridad + Evidencia</span>
 
-          <div class="nav-links" data-nav>
-            <a href="#servicios">Servicios</a>
-            <a href="#materiales">Materiales</a>
-            <a href="#cumplimiento">Cumplimiento</a>
-            <a href="#para-quien">¿Para quién?</a>
-            <a href="#cotizar">Cotizar</a>
+        <a
+          class="nav__link nav__link--soft tira__cta"
+          target="_blank"
+          rel="noopener"
+          href="https://clientes.boxfox1.com"
+        >
+          Clientes
+        </a>
+      </div>
+    </div>
+
+    <!-- Cabecera -->
+    <header class="cabecera" data-cabecera>
+      <div class="wrap cabecera__inner">
+        <a class="marca" href="#inicio" aria-label="Ir al inicio">
+          <img
+            class="marca__logo"
+            src="assets/img/boxfox1.logo.white.svg"
+            alt="Boxfox1"
+            width="250"
+            height="40"
+            loading="eager"
+            decoding="async"
+          />
+          <span class="marca__tag">Imprenta</span>
+        </a>
+
+        <nav class="nav" aria-label="Navegación principal">
+          <a class="nav__link is-active" href="#inicio">Inicio</a>
+          <a class="nav__link" href="#servicios">Servicios</a>
+          <a class="nav__link" href="#materiales">Materiales</a>
+          <a class="nav__link" href="#cumplimiento">Cumplimiento</a>
+          <a class="nav__link" href="#para-quien">¿Para quién?</a>
+          <a class="nav__link" href="#cotizar">Cotizar</a>
+        </nav>
+
+        <button
+          class="navbtn"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          data-navbtn
+        >
+          <span class="navbtn__line" aria-hidden="true"></span>
+          <span class="navbtn__line" aria-hidden="true"></span>
+          <span class="navbtn__line" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <!-- Panel móvil -->
+      <div class="panel" data-panel aria-hidden="true">
+        <div class="wrap panel__inner">
+          <a class="panel__link is-active" href="#inicio">Inicio</a>
+          <a class="panel__link" href="#servicios">Servicios</a>
+          <a class="panel__link" href="#materiales">Materiales</a>
+          <a class="panel__link" href="#cumplimiento">Cumplimiento</a>
+          <a class="panel__link" href="#para-quien">¿Para quién?</a>
+          <a class="panel__link panel__link--cta" href="#cotizar">Cotizar</a>
+
+          <div class="panel__meta">
+            <div class="panel__metaTitle">Contacto directo</div>
 
             <a
-              class="btn btn-wa"
-              href="https://wa.me/4444989198?text=IMPRENTA.Boxfox1%20Quiero%20cotizar%20material%20industrial"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="WhatsApp Boxfox1 Imprenta"
+              class="panel__metaLink"
+              href="mailto:info@boxfox1.com?subject=Imprenta%20Boxfox1%20|%20Cotizaci%C3%B3n&body=Origen%3A%20imprenta.boxfox1.com%0A%0AHola%20Boxfox1%2C%20quiero%20cotizar%20material%20industrial.%0A%0AProducto%2FMaterial%3A%0AMedidas%3A%0ACantidad%3A%0AAcabados%3A%0ACiudad%20de%20entrega%3A%0AFecha%20requerida%3A%0A"
+              >info@boxfox1.com</a
             >
-              WhatsApp
-            </a>
+
+            <a
+              class="panel__metaLink"
+              target="_blank"
+              rel="noopener"
+              href="https://wa.me/524444989198?text=Hola%20Boxfox1%2C%20vengo%20de%20imprenta.boxfox1.com%20y%20quiero%20cotizar%20material%20industrial.%0A%0AProducto%2FMaterial%3A%0AMedidas%3A%0ACantidad%3A%0AAcabados%3A%0ACiudad%20de%20entrega%3A%0AFecha%20requerida%3A%0A"
+              >WhatsApp 444 498 9198</a
+            >
           </div>
-        </nav>
+        </div>
       </div>
     </header>
 
-    <main id="inicio">
-      <!-- HERO (ancho completo, sin imagen hero) -->
-      <section class="hero">
-        <div class="container">
-          <article class="hero-card">
-            <div class="pill">Impresión digital · Serigrafía · Señalética</div>
-
-            <h1>Imprenta industrial para operación, seguridad y cumplimiento.</h1>
-
-            <p class="lead">
-              Producción confiable para plantas, oficinas y parques industriales:
-              <strong>señalética</strong>, <strong>etiquetas</strong>, <strong>identificación visual</strong>
-              y <strong>materiales internos</strong> listos para tu operación diaria.
+    <main id="principal">
+      <!-- HERO -->
+      <section
+        id="inicio"
+        class="hero hero--light"
+        aria-label="Portada Imprenta"
+      >
+        <div class="wrap hero__grid">
+          <div class="heroCopy">
+            <h1 class="h1">
+              Impresión para operación, seguridad y cumplimiento.
+            </h1>
+                        <p class="lead">
+              Cobertura en <strong>San Luis Potosí</strong>,
+              <strong>Bajío</strong> y proyectos a nivel
+              <strong>nacional</strong>.
+              Podemos ayudarte para diferentes proyectos o eventos de manera automatica o por pedido.
             </p>
-
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#cotizar">Solicitar cotización</a>
-              <a
-                class="btn btn-ghost"
-                href="https://wa.me/4444989198?text=IMPRENTA.Boxfox1%20Quiero%20cotizar%20material%20industrial"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Hablar por WhatsApp
-              </a>
+            <div class="heroKicker">
+              Impresión digital · Serigrafía · Señalética
             </div>
-
-            <div class="hero-checks" aria-label="Beneficios">
-              <span>✓ Tirajes cortos a volumen</span>
-              <span>✓ Señalética para operación y seguridad</span>
-              <span>✓ Soporte para campañas internas</span>
-              <span>✓ Entrega coordinada</span>
+            <br />
+            <div class="hero__actions">
+              <a class="btn btn--cta" href="#cotizar">Solicitar cotización</a>
             </div>
-          </article>
+          </div>
+
+          <aside class="heroAside" aria-label="Qué fabricamos">
+            <div class="infoCard">
+              <div class="infoCard__k">Impresión para</div>
+              <ul class="list list--tight">
+                <li>Señalética</li>
+                <li>Etiquetas</li>
+                <li>Materiales internos</li>
+                <li>Documentos generales</li>
+                <li>Varios más</li>
+              </ul>
+
+              <div class="infoCard__meta">
+                <div><strong>Ubicación base:</strong> San Luis Potosí</div>
+              </div>
+
+              <div class="infoCard__actions">
+                <a class="microcta" href="#cotizar">Solicitar cotización →</a>
+              </div>
+            </div>
+          </aside>
         </div>
       </section>
 
-      <!-- APLICACIONES COMUNES (3 cards) -->
-      <section class="section" aria-labelledby="aplicaciones-title">
-        <div class="container">
-          <header class="section-head">
-            <h2 id="aplicaciones-title">Aplicaciones comunes</h2>
-            <p>Material operativo, visual y durable para comunicación interna y seguridad.</p>
+      <!-- APLICACIONES COMUNES -->
+      <section class="seccion seccion--banda" aria-label="Aplicaciones comunes">
+        <div class="wrap">
+          <header class="seccion__head">
+            <div class="label">APLICACIONES</div>
+            <h2 class="h2 h2--line">Aplicaciones comunes</h2>
+            <p class="p">
+              Material operativo, visual y durable para comunicación interna y
+              seguridad.
+            </p>
           </header>
 
-          <div class="grid grid-3">
+          <div class="cards3">
             <article class="card">
-              <div class="card-head">Seguridad y señalización</div>
-              <div class="card-body">
-                <ul>
-                  <li>Rutas de evacuación, áreas y puntos críticos</li>
-                  <li>Avisos e instructivos visuales</li>
-                  <li>Marcaje e identificación de equipos / zonas</li>
-                </ul>
-              </div>
+              <h3 class="h3">Seguridad y señalización</h3>
+              <ul class="list list--tight">
+                <li>Rutas de evacuación, áreas y puntos críticos</li>
+                <li>Avisos e instructivos visuales</li>
+                <li>Marcaje e identificación de equipos / zonas</li>
+              </ul>
             </article>
 
             <article class="card">
-              <div class="card-head">Etiquetas e identificación</div>
-              <div class="card-body">
-                <ul>
-                  <li>Etiquetas de control, inventario y trazabilidad</li>
-                  <li>Stickers de advertencia / uso / restricción</li>
-                  <li>Identificación por áreas, procesos o roles</li>
-                </ul>
-              </div>
+              <h3 class="h3">Etiquetas e identificación</h3>
+              <ul class="list list--tight">
+                <li>Etiquetas de control, inventario y trazabilidad</li>
+                <li>Stickers de advertencia / uso / restricción</li>
+                <li>Identificación por áreas, procesos o roles</li>
+              </ul>
             </article>
 
             <article class="card">
-              <div class="card-head">Capacitación y evidencia</div>
-              <div class="card-body">
-                <ul>
-                  <li>Material interno para capacitación y brigadas</li>
-                  <li>Carpetas, formatos y tableros operativos</li>
-                  <li>Evidencia visual para auditorías internas</li>
-                </ul>
+              <h3 class="h3">Capacitación y evidencia</h3>
+              <ul class="list list--tight">
+                <li>Material interno para capacitación y brigadas</li>
+                <li>Carpetas, formatos y tableros operativos</li>
+                <li>Evidencia visual para auditorías internas</li>
+              </ul>
 
-                <p class="tip">
-                  Tip: apóyate con recursos y guías en <a href="https://blog.boxfox1.com" target="_blank" rel="noopener noreferrer">blog.boxfox1.com</a>.
-                </p>
-              </div>
+              <p class="p" style="margin-top: 10px; font-size: 13px">
+                Tip: apóyate con recursos y guías en
+                <a
+                  class="link"
+                  href="https://blog.boxfox1.com/"
+                  target="_blank"
+                  rel="noopener"
+                  >blog.boxfox1.com</a
+                >.
+              </p>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- SERVICIOS (2 cards) -->
-      <section id="servicios" class="section" aria-labelledby="servicios-title">
-        <div class="container">
-          <header class="section-head">
-            <h2 id="servicios-title">Servicios</h2>
-            <p>Enfoque industrial: claridad, durabilidad y consistencia en producción.</p>
+      <!-- SERVICIOS -->
+      <section id="servicios" class="seccion" aria-label="Servicios">
+        <div class="wrap">
+          <header class="seccion__head">
+            <div class="label">SERVICIOS</div>
+            <h2 class="h2 h2--line">Servicios</h2>
+            <p class="p">
+              Enfoque industrial: claridad, durabilidad y consistencia en
+              producción.
+            </p>
           </header>
 
-          <div class="grid grid-2">
+          <div class="cards3" style="grid-template-columns: repeat(2, 1fr)">
             <article class="card">
-              <div class="card-head">Impresión digital</div>
-              <div class="card-body">
-                <p class="muted">
-                  Ideal para tirajes cortos y medianos, cambios rápidos y materiales personalizados.
-                </p>
-                <ul>
-                  <li>Volantes, trípticos, manuales</li>
-                  <li>Tarjetas, papelería, folders</li>
-                  <li>Etiquetas y stickers</li>
-                  <li>Material para capacitación / eventos</li>
-                </ul>
-              </div>
+              <h3 class="h3">Impresión digital</h3>
+              <p class="p">
+                Ideal para tirajes cortos y medianos, cambios rápidos y
+                materiales personalizados.
+              </p>
+              <ul class="list list--tight">
+                <li>Volantes, trípticos, manuales</li>
+                <li>Tarjetas, papelería, folders</li>
+                <li>Etiquetas y stickers</li>
+                <li>Material para capacitación / eventos</li>
+              </ul>
             </article>
 
             <article class="card">
-              <div class="card-head">Serigrafía</div>
-              <div class="card-body">
-                <p class="muted">
-                  Ideal para tirajes medianos y grandes, con alta resistencia y durabilidad.
-                </p>
-                <ul>
-                  <li>Playeras y uniformes corporativos</li>
-                  <li>Señalización y marcaje</li>
-                  <li>Bolsas, carpetas, material promocional</li>
-                  <li>Campañas internas y comunicación visual</li>
-                </ul>
-              </div>
+              <h3 class="h3">Serigrafía</h3>
+              <p class="p">
+                Ideal para tirajes medianos y grandes, con alta resistencia y
+                durabilidad.
+              </p>
+              <ul class="list list--tight">
+                <li>Playeras y uniformes corporativos</li>
+                <li>Señalización y marcaje</li>
+                <li>Bolsas, carpetas, material promocional</li>
+                <li>Campañas internas y comunicación visual</li>
+              </ul>
             </article>
           </div>
         </div>
       </section>
 
       <!-- MATERIALES -->
-      <section id="materiales" class="section" aria-labelledby="materiales-title">
-        <div class="container">
-          <header class="section-head">
-            <h2 id="materiales-title">Materiales que trabajamos</h2>
-            <p>La disponibilidad depende del proyecto y uso final.</p>
-          </header>
+<section
+  id="materiales"
+  class="seccion seccion--banda"
+  aria-label="Materiales"
+>
+  <div class="wrap">
+    <header class="seccion__head">
+      <div class="label">MATERIALES</div>
+      <h2 class="h2 h2--line">Materiales que trabajamos</h2>
+      <p class="p">
+        La disponibilidad depende del proyecto y uso final.
+      </p>
+    </header>
 
-          <div class="chips" role="list">
-            <span class="chip" role="listitem">Papel y cartulina</span>
-            <span class="chip" role="listitem">Vinil</span>
-            <span class="chip" role="listitem">Textil</span>
-            <span class="chip" role="listitem">Plástico</span>
-            <span class="chip" role="listitem">Materiales promocionales</span>
-          </div>
-        </div>
-      </section>
+    <div class="chips" style="margin-top: 18px;">
+      <span>Papel y cartulina</span>
+      <span>Vinil</span>
+      <span>Textil</span>
+      <span>Plástico</span>
+      <span>Materiales promocionales</span>
+    </div>
+  </div>
+</section>
 
       <!-- CUMPLIMIENTO -->
-      <section id="cumplimiento" class="section" aria-labelledby="cumplimiento-title">
-        <div class="container">
-          <header class="section-head">
-            <h2 id="cumplimiento-title">Impresión alineada a cumplimiento</h2>
-            <p>Materiales para operación segura, auditoría y estandarización interna.</p>
+      <section id="cumplimiento" class="seccion" aria-label="Cumplimiento">
+        <div class="wrap">
+          <header class="seccion__head">
+            <div class="label">CUMPLIMIENTO</div>
+            <h2 class="h2 h2--line">Impresión alineada a cumplimiento</h2>
+            <p class="p">
+              Materiales para operación segura, auditoría y estandarización
+              interna.
+            </p>
           </header>
 
-          <div class="grid grid-3">
+          <div class="cards3">
             <article class="card">
-              <div class="card-head">Señalética y seguridad</div>
-              <div class="card-body">
-                <ul>
-                  <li>Señalización de áreas, rutas y puntos críticos</li>
-                  <li>Tableros, avisos, instructivos visuales</li>
-                  <li>Marcaje e identificación de equipos / zonas</li>
-                </ul>
-              </div>
+              <h3 class="h3">Señalética y seguridad</h3>
+              <ul class="list list--tight">
+                <li>Señalización de áreas, rutas y puntos críticos</li>
+                <li>Tableros, avisos, instructivos visuales</li>
+                <li>Marcaje e identificación de equipos / zonas</li>
+              </ul>
             </article>
 
             <article class="card">
-              <div class="card-head">Etiquetas e identificación</div>
-              <div class="card-body">
-                <ul>
-                  <li>Etiquetas de control, inventario y trazabilidad</li>
-                  <li>Stickers de advertencia / uso / restricción</li>
-                  <li>Identificación por áreas, procesos o roles</li>
-                </ul>
-              </div>
+              <h3 class="h3">Etiquetas e identificación</h3>
+              <ul class="list list--tight">
+                <li>Etiquetas de control, inventario y trazabilidad</li>
+                <li>Stickers de advertencia / uso / restricción</li>
+                <li>Identificación por áreas, procesos o roles</li>
+              </ul>
             </article>
 
             <article class="card">
-              <div class="card-head">Capacitación y evidencia</div>
-              <div class="card-body">
-                <ul>
-                  <li>Material interno para capacitación y brigadas</li>
-                  <li>Carpetas, formatos y tableros de seguimiento</li>
-                  <li>Evidencia visual para auditorías internas</li>
-                </ul>
-                <p class="tip">
-                  Tip: apóyate con recursos y guías en <a href="https://blog.boxfox1.com" target="_blank" rel="noopener noreferrer">blog.boxfox1.com</a>.
-                </p>
-              </div>
+              <h3 class="h3">Capacitación y evidencia</h3>
+              <ul class="list list--tight">
+                <li>Material interno para capacitación y brigadas</li>
+                <li>Carpetas, formatos y tableros de seguimiento</li>
+                <li>Evidencia visual para auditorías internas</li>
+              </ul>
+              <p class="p" style="margin-top: 10px; font-size: 13px">
+                Tip: apóyate con recursos y guías en
+                <a
+                  class="link"
+                  href="https://blog.boxfox1.com/"
+                  target="_blank"
+                  rel="noopener"
+                  >blog.boxfox1.com</a
+                >.
+              </p>
             </article>
           </div>
         </div>
       </section>
 
       <!-- PARA QUIÉN -->
-      <section id="para-quien" class="section" aria-labelledby="paraquien-title">
-        <div class="container">
-          <header class="section-head">
-            <h2 id="paraquien-title">¿Para qué tipo de empresas?</h2>
-            <p>Implementación rápida para comunicación operativa y seguridad.</p>
+      <section
+        id="para-quien"
+        class="seccion seccion--banda"
+        aria-label="Para quién"
+      >
+        <div class="wrap">
+          <header class="seccion__head">
+            <div class="label">MERCADOS</div>
+            <h2 class="h2 h2--line">¿Para qué tipo de empresas?</h2>
+            <p class="p">
+              Implementación rápida para comunicación operativa y seguridad.
+            </p>
           </header>
 
-          <div class="grid grid-3">
+          <div class="cards3">
             <article class="card">
-              <div class="card-head">Plantas industriales</div>
-              <div class="card-body">
-                <p>Comunicación operativa y seguridad.</p>
-              </div>
+              <h3 class="h3">Plantas industriales</h3>
+              <p class="p">Comunicación operativa y seguridad.</p>
             </article>
 
             <article class="card">
-              <div class="card-head">Oficinas corporativas</div>
-              <div class="card-body">
-                <p>Material interno, identidad y presentaciones.</p>
-              </div>
+              <h3 class="h3">Oficinas corporativas</h3>
+              <p class="p">Material interno, identidad y presentaciones.</p>
             </article>
 
             <article class="card">
-              <div class="card-head">Parques industriales</div>
-              <div class="card-body">
-                <p>Señalización y comunicación estándar.</p>
-              </div>
+              <h3 class="h3">Parques industriales</h3>
+              <p class="p">Señalización y comunicación estándar.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- FORM (Formspree) -->
-      <section id="cotizar" class="section" aria-labelledby="cotizar-title">
-        <div class="container">
-          <header class="section-head">
-            <h2 id="cotizar-title">Información necesaria para cotizar</h2>
-            <p>Mientras más específico, más rápido y preciso será el costo final.</p>
+      <!-- COTIZAR + FOOTER V3 -->
+      <section
+        id="cotizar"
+        class="seccion seccion--mando seccion--bottom"
+        aria-label="Cotizar y pie"
+      >
+        <div class="wrap">
+          <header class="seccion__head">
+            <div class="label">COTIZAR</div>
+            <h2 class="h2 h2--line">¿Listo para cotizar?</h2>
+            <p class="p">
+              Envíanos plano o requisitos y te respondemos con una propuesta
+              técnica clara. (Incluye origen: imprenta.boxfox1.com)
+            </p>
           </header>
 
-          <div class="card form-card">
-            <div class="card-body">
+          <div class="contact">
+            <div class="contactCard">
+              <div class="contactCard__title">
+                <div class="sendPlan">
+                  <div class="sendPlan__title">¿Cómo enviarnos el plano?</div>
+
+                  <ul class="sendPlan__list">
+                    <li>
+                      <strong>Subir archivos (recomendado):</strong>
+                      <a
+                        href="https://forms.gle/D37t2dYFgRkmt4qR8"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        cargar planos / STEP / DWG aquí →
+                      </a>
+                    </li>
+                    <br />
+                    <li>
+                      <strong>WhatsApp:</strong>
+                      PDF/JPG o link (Drive / OneDrive / Dropbox) — respuesta
+                      rápida.
+                    </li>
+                    <br />
+                    <li>
+                      <strong>Correo:</strong>
+                      adjunta PDF/DWG/STEP a
+                      <a href="mailto:info@boxfox1.com"> info@boxfox1.com </a>.
+                    </li>
+                    <br />
+                    <li>
+                      <strong>Archivos grandes:</strong>
+                      utiliza el formulario (subida directa a Drive).
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="contactCard contactCard--soft">
+              <div class="contactCard__title">Formulario (correo)</div>
+
               <form
                 id="quoteForm"
-                class="form"
                 action="https://formspree.io/f/mdaldoqr"
                 method="POST"
+                style="margin-top: 10px"
               >
-                <input type="hidden" name="origen" value="imprenta.boxfox1.com" />
-                <input type="hidden" name="_subject" value="IMPRENTA.Boxfox1 | Solicitud de cotización" />
-
-                <div class="form-grid">
-                  <div class="field">
-                    <label for="nombre">Nombre</label>
-                    <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" autocomplete="name" required />
-                  </div>
-
-                  <div class="field">
-                    <label for="empresa">Empresa</label>
-                    <input id="empresa" name="empresa" type="text" placeholder="Nombre de la empresa" autocomplete="organization" />
-                  </div>
-
-                  <div class="field">
-                    <label for="telefono">Teléfono / WhatsApp</label>
-                    <input id="telefono" name="telefono" type="tel" placeholder="444 000 0000" autocomplete="tel" required />
-                  </div>
-
-                  <div class="field">
-                    <label for="ciudad">Ciudad de entrega</label>
-                    <input id="ciudad" name="ciudad" type="text" placeholder="Ej. San Luis Potosí" autocomplete="address-level2" />
-                  </div>
-
-                  <div class="field field-full">
-                    <label for="mensaje">Mensaje</label>
-                    <textarea
-                      id="mensaje"
-                      name="mensaje"
-                      rows="6"
-                      placeholder="Describe tu requerimiento: tipo de material, medidas, cantidad, acabados, fecha requerida…"
-                      required
-                    ></textarea>
-                  </div>
+                <div class="form__row">
+                  <label>
+                    Nombre
+                    <input name="name" type="text" autocomplete="name" />
+                  </label>
+                  <label>
+                    Empresa
+                    <input
+                      name="company"
+                      type="text"
+                      autocomplete="organization"
+                    />
+                  </label>
                 </div>
 
-                <div class="form-actions">
-                  <button class="btn btn-primary" type="submit">Enviar por correo</button>
+                <div class="form__row">
+                  <label>
+                    Teléfono / Email
+                    <input
+                      name="contact"
+                      type="text"
+                      placeholder="Teléfono o correo"
+                    />
+                  </label>
+                  <label>
+                    Ciudad
+                    <input
+                      name="city"
+                      type="text"
+                      autocomplete="address-level2"
+                    />
+                  </label>
+                </div>
 
-                  <button class="btn btn-wa" type="button" id="btnWhatsForm">
-                    Enviar por WhatsApp
+                <label>
+                  Descripción
+                  <textarea
+                    name="message"
+                    rows="4"
+                    placeholder="Pieza, material, tolerancias, cantidad, fecha requerida…"
+                    required
+                  ></textarea>
+                </label>
+
+                <input
+                  type="hidden"
+                  name="origin"
+                  value="imprenta.boxfox1.com"
+                />
+                <input
+                  type="hidden"
+                  name="_subject"
+                  value="[imprenta.boxfox1.com] Nueva solicitud de cotización"
+                />
+                <input
+                  type="text"
+                  name="_gotcha"
+                  style="display: none"
+                  tabindex="-1"
+                  autocomplete="off"
+                />
+
+                <div class="form__actions">
+                  <button class="btn btn--cta" type="submit">
+                    Enviar solicitud
                   </button>
-
-                  <p class="form-note">
-                    *Si ya tienes arte/archivo, envíalo por correo o WhatsApp (PDF/AI/PNG).
-                  </p>
+                  <button
+                    class="btn btn--sec btn--privacy"
+                    type="button"
+                    data-open-privacy
+                  >
+                    Aviso de privacidad
+                  </button>
                 </div>
+
+                <p class="mutedMini">Origen: imprenta.boxfox1.com</p>
               </form>
             </div>
           </div>
         </div>
+
+        <!-- FOOTER V3 (una fila) -->
+        <footer class="footer" aria-label="Pie de página">
+          <div class="wrap footer__inner footer__inner--oneLine">
+            <div class="footer__left">
+              <a
+                class="footer__link footer__link--legal"
+                href="https://corporativo.boxfox1.com/"
+                target="_blank"
+                rel="noopener"
+              >
+                Corporativo Boxfox1
+              </a>
+              <span class="footer__dot">© 2026.</span>
+            </div>
+
+            <div class="footer__mid">San Luis Potosí · Bajío · Nacional</div>
+
+            <div class="footer__right">
+              <a
+                class="footer__link"
+                href="mailto:info@boxfox1.com?subject=%5Bimprenta.boxfox1.com%5D%20Contacto"
+              >
+                info@boxfox1.com
+              </a>
+              <span class="footer__sep">·</span>
+              <a
+                class="footer__link"
+                target="_blank"
+                rel="noopener"
+                href="https://wa.me/524444989198?text=Hola%20Boxfox1%2C%20vengo%20de%20imprenta.boxfox1.com%20y%20quiero%20informaci%C3%B3n."
+              >
+                WhatsApp 4444989198
+              </a>
+              <span class="footer__sep">·</span>
+              <a
+                class="footer__link"
+                target="_blank"
+                rel="noopener"
+                href="https://www.linkedin.com/company/boxfox1industry"
+              >
+                LinkedIn
+              </a>
+              <span class="footer__sep">·</span>
+              <a class="footer__link" href="#" data-open-privacy
+                >Aviso de privacidad</a
+              >
+            </div>
+          </div>
+        </footer>
       </section>
-    </main>
 
-    <!-- FOOTER -->
-    <footer class="footer">
-      <div class="container footer-grid">
-        <div>
-          <div class="footer-title">Boxfox1 Imprenta Industrial</div>
-          <p class="footer-muted">Materiales para operación, seguridad y comunicación interna.</p>
-          <small class="footer-muted">© 2026 Boxfox1. Todos los derechos reservados.</small>
-        </div>
+      <!-- WhatsApp FAB (estándar Boxfox1) -->
+      <a
+        class="wafab"
+        target="_blank"
+        rel="noopener"
+        href="https://wa.me/524444989198?text=Hola%20Boxfox1%2C%20vengo%20de%20imprenta.boxfox1.com%20y%20quiero%20cotizar%20un%20imprenta."
+        aria-label="Contactar por WhatsApp"
+      >
+        <img
+          src="assets/img/icons/whatsapp.svg"
+          alt="WhatsApp"
+          aria-hidden="true"
+        />
+      </a>
 
-        <div>
-          <div class="footer-title">Contacto</div>
-          <ul class="footer-links">
-            <li><a href="mailto:info@boxfox1.com">info@boxfox1.com</a></li>
-            <li><a href="https://wa.me/4444989198?text=IMPRENTA.Boxfox1%20Contacto" target="_blank" rel="noopener noreferrer">WhatsApp 4444989198</a></li>
-            <li><a href="https://www.linkedin.com/company/boxfox1/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-          </ul>
-        </div>
+      <!-- PRIVACIDAD MODAL (V3 estable) -->
+      <div
+        class="modal"
+        id="privacyModal"
+        role="dialog"
+        aria-modal="true"
+        aria-hidden="true"
+        aria-labelledby="privacyTitle"
+        aria-describedby="privacyDesc"
+      >
+        <div class="modal__backdrop" data-modal-close></div>
 
-        <div>
-          <div class="footer-title">Ecosistema</div>
-          <ul class="footer-links">
-            <li><a href="https://servicios.boxfox1.com" target="_blank" rel="noopener noreferrer">Servicios Industriales</a></li>
-            <li><a href="https://blog.boxfox1.com" target="_blank" rel="noopener noreferrer">Blog</a></li>
-          </ul>
+        <div class="modal__panel" role="document">
+          <div class="modal__top">
+            <div class="modal__kicker">
+              <span class="kicker__dot" aria-hidden="true"></span>
+              AVISO DE PRIVACIDAD
+            </div>
+
+            <button
+              class="modal__x"
+              type="button"
+              aria-label="Cerrar"
+              data-modal-close
+            >
+              ×
+            </button>
+          </div>
+
+          <h2 class="h2" id="privacyTitle" style="margin-top: 8px">
+            Tratamiento de datos personales
+          </h2>
+
+          <p class="p" id="privacyDesc" style="margin-top: 6px">
+            La información proporcionada en este sitio (nombre, empresa, correo,
+            teléfono y detalles técnicos) se utiliza exclusivamente para atender
+            tu solicitud de cotización y dar seguimiento comercial/operativo.
+            <br /><br />
+            No compartimos tus datos con terceros ajenos al servicio. Puedes
+            solicitar acceso, rectificación o eliminación escribiendo a
+            <a
+              class="link"
+              href="mailto:info@boxfox1.com?subject=Privacidad%20|%20Solicitud%20ARCO&body=Origen%3A%20imprenta.boxfox1.com%0A%0AHola%20Boxfox1%2C%20quiero%20ejercer%20mis%20derechos%20ARCO.%0A%0ANombre%3A%0ACorreo%3A%0ASolicitud%3A%0A"
+              >info@boxfox1.com</a
+            >.
+          </p>
+
+          <div class="modal__actions">
+            <button class="btn btn--cta" type="button" data-modal-close>
+              Entendido
+            </button>
+          </div>
+
+          <p class="muted" style="font-size: 12px; margin-top: 10px">
+            Origen: imprenta.boxfox1.com · Última actualización: 2026.
+          </p>
         </div>
       </div>
-    </footer>
+    </main>
 
-    <!-- JS -->
-    <script src="assets/js/main.js?v=1" defer></script>
+    <script src="assets/js/main.js" defer></script>
   </body>
 </html>
